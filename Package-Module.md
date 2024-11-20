@@ -5,7 +5,7 @@
 
 Create a new shipping box in the app, scanning or selecting the items to include in the box.
 
-![image1](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/2c6d43d4bdc669ff4ef3103c4b898db3a45b8dd7/Plur-Docs/docs/images/Package_86546498.png)
+![Image1](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/15688ba3b6a90855a467c79c351f7871e6f21851/Plur-Docs/docs/images/Package_86546498.png)
 
 ## 2. ShipStation Integration and Validation (Optional)
    - Set up the shipping agent and ShipStation service to sync shipments with this platform.
