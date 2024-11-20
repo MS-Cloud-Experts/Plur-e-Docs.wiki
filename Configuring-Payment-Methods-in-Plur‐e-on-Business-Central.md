@@ -25,3 +25,5 @@ To set up payment methods for the **Plur-e** application in **Business Central**
 - The **General Journal Template** is where you create the **"Payments"** template.
 - The **General Journal Batches** are where you configure the individual payment methods, including the **name**, **balance account type**, **balance account number**, and **payment method code**.
 - The payment methods configured in **Business Central** need to be replicated in the **Plur-e Dashboard** for them to be available in the **mobile application**.
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Plur%E2%80%90e-Sales-Manual)
