@@ -51,3 +51,7 @@ For proper connectivity with printers and other devices, ensure that the Plur-e 
 ---
 
 This guide provides a streamlined process for managing payments and print functions within the Plur-e Mobile app, supporting users in efficiently completing payment and printing tasks.
+
+---
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
