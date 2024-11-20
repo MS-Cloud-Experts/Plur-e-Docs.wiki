@@ -1,0 +1,1 @@
+https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Payment-Manual#plur-e-payment-module-guide
