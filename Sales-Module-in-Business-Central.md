@@ -119,3 +119,6 @@ Sales Credit Memos reverse or adjust previously posted sales transactions, espec
 | **Sales Credit Memo** | Reverses or corrects transactions, especially for unpaid or erroneous invoices.         | Cancels or recreates original invoices.         |
 
 
+---
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
