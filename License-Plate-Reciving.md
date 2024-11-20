@@ -46,3 +46,5 @@
 
 ## Document Flow
 Purchase Order → Warehouse Receipt → License Plates (Optional) → Put-away Activity → Registered Put-away
+
+[Recording Receive full.txt](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/e3c9a4ccc1855c491536a7d553dc0a414569142f/Plur-Docs/docs/txt/Recording%20Receive%20full.txt)
