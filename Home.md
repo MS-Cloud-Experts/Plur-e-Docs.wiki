@@ -10,6 +10,6 @@ Welcome to the Plur-e-Docs wiki!
 7. [Package Module](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Package-Module)
 8. [Payment Manual](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Payment-Manual)
 9. [Sales Module in Business Central](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Sales-Module-in-Business-Central)
-10.[Plur-e Sales Manual](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Plur%E2%80%90e-Sales-Manual)
+10. [Plur-e Sales Manual](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Plur%E2%80%90e-Sales-Manual)
 
 ---
