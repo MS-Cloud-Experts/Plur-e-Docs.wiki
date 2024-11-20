@@ -160,3 +160,8 @@ Plur-E is a sales application integrated with Business Central.
 ---
 
 This manual provides a structured guide to managing orders, returns, invoices, and credit memos in the Plur-e application. The structure facilitates navigation and is suitable for training a chatbot AI.
+
+---
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
+
