@@ -1,6 +1,7 @@
 Welcome to the Plur-e-Docs wiki!
 
 ## **Table of Contents**
+---
 1. [Configuring Payment Methods](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Configuring-Payment-Methods-in-Plur%E2%80%90e-on-Business-Central)
 2. [General Inventory Count](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/General-Inventory-Count)
 3. [Inventory Cycle Count Manual](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki/Inventory-Cycle-Count-Manual)
