@@ -74,3 +74,7 @@ This guide details the step-by-step process for creating and processing a wareho
 - Always ensure proper assignment of warehouse employees and license plates
 
 [Recording_Shiptment_full.txt](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/985d2cc132a213892749155afe93ffa8dfb24619/Plur-Docs/docs/txt/Recording_Shiptment_full.txt)
+
+---
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
