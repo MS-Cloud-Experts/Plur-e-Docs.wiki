@@ -131,3 +131,5 @@ This manual provides step-by-step guidance on performing the Inventory Cycle Cou
 ---
 
 This guide provides a structured process for efficient inventory cycle counting, supporting accuracy and effective synchronization with Business Central.
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
