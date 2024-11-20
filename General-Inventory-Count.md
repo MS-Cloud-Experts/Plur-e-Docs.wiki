@@ -58,3 +58,5 @@
 - Document any discrepancies
 - Regular verification of sync status
 - Check all adjustments before posting
+
+[Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
