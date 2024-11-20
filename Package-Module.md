@@ -1,7 +1,7 @@
 ## 1. Creating Shipping Boxes
    - Once the corresponding items have been entered in the pick, the option to create packages can be used to ship the items.:
 
-![Image0](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/135b1fdaf75f809f1194e40d0c75f74cb4005b67/Plur-Docs/docs/images/Package_86546497.png)
+![Image0](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/990245179539c357f5378feae0a46b7a9016ad66/Plur-Docs/docs/images/Package_86546497.png)
 
 Create a new shipping box in the app, scanning or selecting the items to include in the box.
 
