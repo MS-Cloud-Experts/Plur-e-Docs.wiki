@@ -44,9 +44,9 @@
 - All lookups (vendor, item, location) must be selected from existing records
 - The process includes several automated system messages confirming successful operations
 
-## Document Flow
-Purchase Order → Warehouse Receipt → License Plates (Optional) → Put-away Activity → Registered Put-away
+## Recording
 
-[Recording Receive full.txt](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/e3c9a4ccc1855c491536a7d553dc0a414569142f/Plur-Docs/docs/txt/Recording%20Receive%20full.txt)
+[Recording](https://github.com/MS-Cloud-Experts/Plur-e-Docs/blob/24cc27fc130049c6bfc42a13030a6fe528f0cb8c/Plur-Docs/docs/yml/Recording%20Receive%20full.yml)
+
 ---
 [Back Home](https://github.com/MS-Cloud-Experts/Plur-e-Docs/wiki)
